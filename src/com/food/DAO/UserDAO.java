@@ -8,8 +8,8 @@
 	public interface UserDAO {
 	
 		void addUser(User user);
-		void updateUser(int userId);
+		void updateUser(User user);
 		void deleteUser(int userId);
 		User getUser(int userId);
-		List<User>getAllUser();
+		List<User>getAllUsers();
 	}

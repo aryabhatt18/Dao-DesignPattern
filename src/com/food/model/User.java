@@ -119,7 +119,13 @@ public class User {
 		this.lastLoginDate = lastLoginDate;
 	}
 	
-	
+	@Override
+	public String toString() {
+	    return "User [userId=" + userId + ", userName=" + userName
+	            + ", email=" + email
+	            + ", address=" + address + ", phoneNumber=" + phoneNumber
+	            + ", lastLoginDate=" + lastLoginDate + "]";
+	}
 	
 	
 	
